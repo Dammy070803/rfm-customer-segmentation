@@ -67,7 +67,7 @@ My recommended priority is: **protect Champions, win back At Risk customers, mov
 python -m venv .venv
 # Windows: .venv\Scripts\Activate.ps1      Mac/Linux: source .venv/bin/activate
 pip install pandas matplotlib openpyxl
-python rfm.py
+python rfm.ipynb
 ```
 Outputs are saved in the `outputs/` folder: `segments.png`, `segment_summary.csv` and `customer_segments.csv`.
 
@@ -76,7 +76,7 @@ Outputs are saved in the `outputs/` folder: `segments.png`, `segment_summary.csv
 rfm-project/
 ├── data/          (not tracked)
 ├── outputs/
-├── rfm.py
+├── rfm.ipynb
 ├── README.md
 └── .gitignore
 
