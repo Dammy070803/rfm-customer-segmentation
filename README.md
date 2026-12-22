@@ -34,7 +34,7 @@ I segmented **5,838 customers**, who generated **$16.4 million** in net revenue,
 | New or Promising | 448 | 7.7% | 1.5% | 244,596 | 27.8 | 1.5 |
 | Needs Attention | 379 | 6.5% | 1.2% | 196,935 | 105.6 | 1.4 |
 
-![Share of customers vs share of revenue](outputs/segments.png)
+
 
 ### Proposed targeted retention actions
 My recommended priority is: **protect Champions, win back At Risk customers, move Loyal customers up, and spend as little as possible on Hibernating customers.**
