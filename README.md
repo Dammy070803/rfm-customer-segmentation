@@ -23,9 +23,9 @@ Python, pandas, matplotlib, VS Code
 ## Results
 
 ### Segmented customers
-I segmented **5,838 customers**, who generated **£16.4 million** in net revenue, into six groups. **Champions** made up just **21.8%** of customers but generated **69.0%** of revenue (about £8,900 per customer), so the business depends heavily on one in five customers. Together with **Loyal** customers, they account for **84.8%** of revenue. At the other end, **Hibernating** customers are the largest group (**31.1%** of customers) but contribute only **4.2%** of revenue, and they last bought an average of **443 days** before the end of the data. **At Risk** customers are worth watching: they ordered about 6 times on average (similar to Loyal customers) but have been silent for about **359 days**, and they hold **£1.36 million** (8.3%) of revenue.
+I segmented **5,838 customers**, who generated **$16.4 million** in net revenue, into six groups. **Champions** made up just **21.8%** of customers but generated **69.0%** of revenue (about $8,900 per customer), so the business depends heavily on one in five customers. Together with **Loyal** customers, they account for **84.8%** of revenue. At the other end, **Hibernating** customers are the largest group (**31.1%** of customers) but contribute only **4.2%** of revenue, and they last bought an average of **443 days** before the end of the data. **At Risk** customers are worth watching: they ordered about 6 times on average (similar to Loyal customers) but have been silent for about **359 days**, and they hold **$1.36 million** (8.3%) of revenue.
 
-| Segment | Customers | Customer % | Revenue % | Total revenue (£) | Avg. recency (days) | Avg. orders |
+| Segment | Customers | Customer % | Revenue % | Total revenue ($) | Avg. recency (days) | Avg. orders |
 |---|---|---|---|---|---|---|
 | Champions | 1,272 | 21.8% | 69.0% | 11,283,650 | 19.4 | 17.1 |
 | Loyal | 1,404 | 24.0% | 15.8% | 2,591,486 | 70.3 | 5.4 |
@@ -40,8 +40,8 @@ I segmented **5,838 customers**, who generated **£16.4 million** in net revenue
 My recommended priority is: **protect Champions, win back At Risk customers, move Loyal customers up, and spend as little as possible on Hibernating customers.**
 
 1. **Champions (1,272 customers, 69.0% of revenue): protect.** Losing even a small share would hurt revenue more than any other segment, so offer loyalty perks, early access to new products and a dedicated contact for the biggest accounts. Avoid blanket discounts, since these customers already buy often (about 17 orders each).
-2. **At Risk (521 customers, £1.36M): win back, and do it first.** These customers used to buy regularly but have been silent for about a year, so the chance of winning them back falls with every month. Send a personal message that refers to what they used to buy, include a time-limited offer, and ask why they stopped.
-3. **Loyal (1,404 customers, 15.8% of revenue): grow.** They buy about 5 times and are still active (about 70 days since their last order), but spend about £1,850 each against about £8,900 for Champions. Offer product bundles, recommendations based on past purchases and volume-based rewards to move them towards Champion behaviour.
+2. **At Risk (521 customers, $1.36M): win back, and do it first.** These customers used to buy regularly but have been silent for about a year, so the chance of winning them back falls with every month. Send a personal message that refers to what they used to buy, include a time-limited offer, and ask why they stopped.
+3. **Loyal (1,404 customers, 15.8% of revenue): grow.** They buy about 5 times and are still active (about 70 days since their last order), but spend about $1,850 each against about $8,900 for Champions. Offer product bundles, recommendations based on past purchases and volume-based rewards to move them towards Champion behaviour.
 4. **New or Promising (448 customers): convert.** They bought recently but only once or twice. Send a welcome message and a second-order incentive, because a second purchase is what turns a new customer into a loyal one.
 5. **Needs Attention (379 customers): remind.** Send a time-limited reminder based on their past purchases while they are still reasonably recent (about 106 days).
 6. **Hibernating (1,814 customers, 4.2% of revenue): low cost only.** This is the biggest group but the least valuable, so use a cheap email-only campaign and stop contacting customers who do not respond.
@@ -79,4 +79,6 @@ rfm-project/
 ├── rfm.py
 ├── README.md
 └── .gitignore
+
 ```
+DONE BY: DAMANPREET SINGH
