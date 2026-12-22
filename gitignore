@@ -1,0 +1,13 @@
+# Raw data (large, and not yours to redistribute)
+data/
+
+# Virtual environment
+.venv/
+
+# Python clutter
+__pycache__/
+*.pyc
+
+# VS Code and macOS
+.vscode/
+.DS_Store
